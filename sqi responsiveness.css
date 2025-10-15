@@ -1,0 +1,560 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* overflow-x: hidden; */
+}
+.img {
+    width: 80px;
+}
+
+.header {
+    box-shadow: 0 0 10px black;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    /* top: 0; */
+    left: 0;
+    right: 0;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+li {
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 600;
+    list-style-type: none;
+    line-height: 14px;
+    color: #0a218a;
+}
+
+.menu {
+    width: 30px;
+    display: none;
+}
+
+.bgimg {
+    background-image: linear-gradient(180deg, rgba(14, 6, 102, 0.82) 91%, #292466 100%, #29c4a9 100%), url(./imgi_43_freepik__a-black-woman-30-years-old-with-glasses-and-dark-h__84444-e1743265489830\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 90%;
+    background-position: center top;
+    height: 107vh;
+    width: 100%;
+}
+
+.bgimg h2 {
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 59px;
+    color: rgb(255, 255, 255);
+    width: 60%;
+    margin-left: 10%;
+    padding-top: 12%;
+}
+
+.bgimg>p {
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    line-height: 24px;
+    color: rgb(255, 255, 255);
+    width: 70%;
+    margin-left: 10%;
+    padding-top: 3%;
+}
+
+.bgimg .guarantee {
+    width: 68%;
+    padding-top: 1rem;
+}
+
+.bgimg button {
+    margin-left: 10%;
+    margin-top: 30px;
+    padding: 6px 21px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ef7028;
+    font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+    font-size: 17px;
+    font-weight: 550;
+    line-height: 29px;
+    color: rgb(255, 255, 255);
+}
+
+
+
+/* SECTION 2 STYLES */
+.list{
+text-align: center;
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+line-height: 40px;
+font-size: 40px;
+color: rgb(38, 33, 101);
+margin-bottom: 70px;
+}
+.parentone{
+padding-bottom: 50px;
+display: grid;
+gap: 30px;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+max-width: 1100px;
+margin: 40px auto;
+
+}
+.digi{
+background-color: white;
+box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.1);
+height: auto;
+padding-bottom: 20px;
+border-radius: 8px;
+}
+.digi2{
+padding-bottom: 90px;
+}
+.digi img{
+width: 80%;
+height: 27vh;
+margin: auto;
+display: flex;
+align-items: center;
+padding-top: 20px;
+}
+.digi h3{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 18px;
+line-height: 18px;
+font-weight: 700;
+color: rgb(0, 7, 91);
+padding-top: 20px;
+width: 90%;
+margin: auto 40px;
+}
+.digi2 h3{
+font-size: 25px;
+text-align: center;
+}
+.digi p{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 15px;
+line-height: 24px;
+font-weight: 300;
+color: rgb(102, 102, 102);
+padding-top: 10px;
+width: 80%;
+margin: auto 40px;
+}
+.digi2 p{
+text-align: center;
+margin: auto auto;
+}
+.btn{
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.sectwo button{
+text-align: center;
+padding: 10px 22px;
+border: none;
+border-radius: 10px;
+background-color: #000059;
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 17px;
+font-weight: 600;
+line-height: 29px;
+color: rgb(255, 255, 255);
+}
+
+/* SEC THREE STYLES */
+.why{
+font-family: Archivo, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 16px;
+font-weight: 700;
+line-height: 29px;
+color: rgb(51, 51, 51);
+text-transform: uppercase;
+letter-spacing: 5px;
+max-width: 40%;
+margin: 90px 120px 0 120px;
+}
+.secthree h4{
+font-family: Archivo, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 50px;
+font-weight: 700;
+line-height: 60px;
+color: rgb(51, 51, 51);
+ margin: 10px 10px 0 110px;
+}
+.secthree h5{
+font-family: Archivo, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 20px;
+font-weight: 700;
+line-height: 24px;
+color: rgb(51, 51, 51);
+margin-top: 20px;
+}
+.world{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-size: 14px;
+font-weight: 550;
+line-height: 28px;
+color: rgb(102, 102, 102);
+margin-top: 10px;
+
+}
+.facts{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+grid-row-gap: 10px;
+grid-column-gap: 90px;
+max-width: 90%;
+margin: 10px 110px;
+}
+
+/* SECTION 4 STYLES */
+.cont4{
+display:grid; 
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 30px;
+ max-width: 1300px;
+margin: 120px auto;
+padding: 60px 20px;
+background-color: white;
+}
+.hello>h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 19px;
+line-height: 23px;
+color: rgb(0, 32, 138);
+width: 90%;
+}
+.pro{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+color: rgb(51, 51, 51);
+width: 70%;
+margin-top: 4%;
+}
+.send{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 20px;
+color: rgb(51, 51, 51);
+margin-top: 5%;
+}
+.enq{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(46, 163, 242);
+margin: 6% 0;
+}
+.quick>h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+}
+.quick p{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+margin-top: 10%;
+}
+.ogbo h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+}
+.old{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+margin-top: 10%;
+width:68%;
+
+}
+.no{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 800;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+margin-top: 8%;
+width:92%;  
+}
+.ib h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+}
+.first{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+margin-top: 10%;
+}
+.road{
+margin-top: 22%;
+}
+.house{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+width: 70%;
+}
+.houses{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+width: 70%;
+margin-top: 12%;    
+}
+.haier{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+margin-top: 14%;
+width: 70%;
+}
+.floor h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+}
+.bank h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+margin-top: 14%;
+}
+.opp{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+width: 70%;
+margin-top: 15%;    
+}
+.abuj h4{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+color: rgb(51, 51, 51);
+margin-top: 14%; 
+}
+.suite{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 22px;
+color: rgb(102, 102, 102);
+width: 70%;
+margin-top: 15%;    
+}
+
+/* Footer styles */
+.foot{
+background-color: #050044;
+padding: 4px 0;
+}
+.foot p{
+font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 22px;   
+color: rgb(255, 255, 255); 
+padding-left: 10%;
+margin-top: 12px;
+}
+
+
+
+
+
+
+
+/* RESPONSIVENESS*/
+@media (max-width:729px) {
+    .links {
+        display: none;
+    }
+    .menu {
+        display: block;
+    }
+    .bgimg h2 {
+    font-size: 32px;
+    line-height: 42px;
+    padding-top: 40px;
+    }
+    .img {
+        width: 55px;
+    }
+    .header {
+        align-items: center;
+    }
+    .header {
+    position: static;
+}
+.secthree h4{
+font-size: 30px;
+ margin: 0 120px 0 12%;
+
+}
+.why{
+    font-size: 16px;
+margin: 90px 120px 0 12%;
+
+}
+.world{
+margin-top: 2%;
+}
+.secthree h5{
+margin-top: 4%;
+}
+.facts{
+margin: 10px 12%;
+
+}
+
+}
+@media (max-width:1250px) {
+    .bgimg h2 {
+        width: 80%;
+    }
+
+    .bgimg>p {
+        width: 80%;
+    }
+
+    .bgimg .guarantee {
+        width: 79%;
+    }
+}
+
+@media (max-width:937px) {
+    .bgimg h2 {
+    width: 90%;
+    }
+ .bgimg p{
+font-size: 13px;
+line-height: 24px;
+ }   
+}
+@media (max-width: 460px) {
+  .bgimg {
+    background-size: cover;   
+    background-position: center; 
+    height: auto;             
+    padding-bottom: 2rem;    
+  }
+
+  .bgimg button {
+    margin-left: 0;        
+    display: block;        
+    margin: 20px auto 0;   
+  }
+}
+@media (max-width:460px) {
+    .list{
+    margin-top: 50px;
+    padding-bottom: 0;
+    }
+    .parentone{
+   margin-top: -50px;     
+    }
+}
+@media (max-width:578px) {
+.why{
+font-size: 13px;
+width: 100%;
+}
+}
+@media (max-width: 390px) {
+  .bgimg {
+    background-size: cover;   
+    background-position: center; 
+    width: 392px;
+    height: auto;             
+    padding-bottom: 2rem;    
+  }
+  header{
+    width: 392px;
+  }
+   .parentone{
+width: 80%;
+  margin: auto;  
+ }
+ .list{
+font-size: 32px;
+margin-bottom: 20px;
+text-align: center;
+ }
+}
